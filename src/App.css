@@ -1,0 +1,137 @@
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  color: #1a73e8;
+}
+
+/* Form */
+.contact-form {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  margin-bottom: 32px;
+}
+
+.contact-form h2 {
+  margin-bottom: 16px;
+  font-size: 1.2rem;
+  color: #444;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.form-row input {
+  flex: 1;
+  min-width: 140px;
+  padding: 10px 14px;
+  border: 1px solid #cdd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-row input:focus {
+  border-color: #1a73e8;
+}
+
+.contact-form button {
+  background: #1a73e8;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.contact-form button:hover {
+  background: #1558b0;
+}
+
+.form-erro {
+  color: #d32f2f;
+  font-size: 0.88rem;
+  margin-bottom: 12px;
+}
+
+/* List */
+.contact-list h2 {
+  font-size: 1.2rem;
+  color: #444;
+  margin-bottom: 16px;
+}
+
+.contact-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.contact-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.contact-phones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.contact-phone {
+  background: #e8f0fe;
+  color: #1a73e8;
+  border-radius: 20px;
+  padding: 2px 12px;
+  font-size: 0.85rem;
+}
+
+.btn-delete {
+  background: transparent;
+  border: none;
+  color: #999;
+  font-size: 1.4rem;
+  cursor: pointer;
+  line-height: 1;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.btn-delete:hover {
+  color: #d32f2f;
+  background: #fdecea;
+}
+
+.empty-list,
+.loading {
+  text-align: center;
+  color: #888;
+  margin-top: 24px;
+}
